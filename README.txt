@@ -1,0 +1,1 @@
+MX VpS: upload bot.py or ZIP. Env Vars: BOT_TOKEN=<new token>, OWNERS=<numeric Telegram ID>. Restart. /start. Configure Telebirr and platform UIDs in admin panel. Original store and admin trading retained. No user-to-user marketplace or restore added. Syntax checked only. Revoke old token.
